@@ -1,0 +1,13 @@
+/* For centering an element horizontaly and vertically, that has a definded max-width */
+
+.flex-parent {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-item {
+  width: 100%;
+  max-width: 300px;
+}
